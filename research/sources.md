@@ -1,0 +1,22 @@
+# Sources read 2026-12-01 (index searches, all flagged index unless noted)
+- Hyde 2005 gender similarities: https://www.sciencedirect.com/topics/psychology/gender-similarities-hypothesis ; PDF https://www.burtthompson.net/uploads/9/6/8/4/9684389/hyde-2005_gender_similarities.pdf — 46 meta-analyses, 78% d≤0.35
+- APA Handbook Psychology of Women 2017/2018: https://www.apa.org/pubs/books/4311534?tab=3
+- WHO depression increases 2017: https://www.who.int/bangladesh/news/detail/28-02-2017-number-of-people-with-depression-increases — women 5.1% vs men 3.6% depression (2015 est), anxiety 4.6 vs 2.6
+- WHO depression fact sheet (2025 update in search): http://who.int/news-room/fact-sheets/detail/depression/?gad_source=1&gclid=CjwKCAjww_iwBhApEiwAuG6ccJQ73qW2mABGMjweS6cHLkAxwdWScl-nBRpCh_Q9TWUuVsK5G3qacBoCKwIQAvD_BwE — 6.9% women vs 4.6% men adults, ~1.5x, >10% pregnant/postpartum
+- WHO perinatal guide: https://www.who.int/news/item/19-09-2022-launch-of-the-who-guide-for-integration-of-perinatal-mental-health — almost 1 in 5 perinatal
+- WHO violence: https://www.who.int/en/news-room/fact-sheets/detail/violence-against-women?concern=/ — 31.6% / 840m, 2023 estimates 2025 report
+- Costa et al 2001: https://pubmed.ncbi.nlm.nih.gov/11519935 — N=23,031, 26 cultures
+- Lippa 2010 summary agreeableness d0.40 neuroticism d0.34, people-things d1.18: https://psycnet.apa.org/record/2010-22259-010
+- Mickelson et al 1997 attachment: https://pubmed.ncbi.nlm.nih.gov/9364763/ — 59% secure 25% avoidant 11% anxious, N=8,080 US 15-54 (via secondary)
+- Meng et al 2015 NCS-R N=5,645: 63.5% secure 22.2% avoidant 5.5% anxious via psycnet record
+- Romans et al menstrual mood review: https://www.sciencedirect.com/science/article/abs/pii/S1550857912001349 — 47 studies, 38% no association, PMDD 3-9% older est, 1.3% community
+- Male default: https://link.springer.com/article/10.1007/s00210-025-04722-7 — FDA 1977 exclusion, NIH Revitalization Act 1993
+- WEIRD Henrich: https://link.springer.com/article/10.1007/s44202-021-00004-4?error=cookies_not_supported&code=0c4f992e-afd1-46e6-aa79-d47fa1b673dc — 96% samples Western, 12% world pop
+- Archetypes: https://archemap.com/en/feminine-archetypes — modern 7 no single author, Bolen 1984, Wolff 1951/1956, no validated test; https://archetypequiz.app/feminine-archetypes/ — "No. Archetypes are not validated"
+- Division 35: https://www.div35.org/aboutus and https://psycnet.apa.org/record/1992-24965-001 — founded 1973, PWQ first vol 1976
+- Landmarks Chesler/Miller/Gilligan: https://gettherapybirmingham.com/blog/a-timeline-of-the-development-of-psychotherapy/
+- Gottman communication: https://ipsychology.net/communication-in-relationships/
+- Apps: https://soula.care/blog/emotions-and-mental-health/soula-care-vs-other-mental-health-apps (commercial, biased - publisher Soula) — Wysa, Clue, Flo, Woebot retired June 2025, Youper shut Sep 2026 per that source; Paired/Lasting: https://www.ixcoach.com/learn/best-app-for-relationship-skills
+- Ethics/FDA: https://pmc.ncbi.nlm.nih.gov/articles/PMC12817016/
+- Eagly social role: https://debug.guilford.com/excerpts/eagly.pdf?t=1
+- Rothbart temperament dimensional: https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/A22663A944890CA61869E261856990DB/S0954579421000511a.pdf/the-centrality-of-temperament-to-the-research-domain-criteria-rdoc-the-earliest-building-blocks-of-psychopathology.pdf
